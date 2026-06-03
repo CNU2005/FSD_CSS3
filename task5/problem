@@ -1,0 +1,10 @@
+Exercise 5: Animated Button 
+Requirements 
+Create a button. 
+Before Hover: 
+Blue background 
+After Hover: 
+Green background 
+Scale 1.1 
+Use: 
+transition: all 0.5s;

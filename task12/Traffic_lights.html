@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Traffic Lights Automation</title>
+    <style>
+        .c{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        .container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            gap: 20px;
+            width: 150px;
+            height: 400px;
+            background-color: black;
+        }
+        .green {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            background-color: green;
+            
+        }
+        .orange {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            background-color: orange;
+            
+        }
+        .red {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            background-color: red;  
+            
+        }
+            .green, .orange, .red {
+                animation: trafficLight 6s linear infinite;
+            }
+            @keyframes trafficLight {
+                0% { opacity: 1; }
+                33% { opacity: 1; }
+                66% { opacity: 0.3; }
+                100% { opacity: 0.3; }
+            }
+            .green {
+                animation-delay: 0s;
+            }
+            .orange {
+                animation-delay: 2s;
+            }
+            .red {
+                animation-delay: 4s;
+            }
+            
+
+    </style>
+</head>
+<body>
+    <div class="c">"
+    <div class="container">
+        <div class="green"></div>
+        <div class="orange"></div>
+        <div class="red"></div>
+    </div>
+    </div>
+</body>
+</html>

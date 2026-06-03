@@ -1,0 +1,19 @@
+.gallery{
+    display: grid;
+    grid-template-columns: repeat(4, 200px);
+    grid-gap: 20px;
+    justify-content: center;
+    align-content: center;
+    margin-top: 150px;
+
+}
+@media screen and (max-width: 600px) {
+    .gallery{
+        grid-template-columns: repeat(1, 200px);
+    }
+}
+@media screen and (min-width: 601px) and (max-width: 1024px) {
+    .gallery{
+        grid-template-columns: repeat(2, 200px);
+    }
+}

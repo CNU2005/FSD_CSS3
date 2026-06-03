@@ -1,0 +1,7 @@
+Exercise 10: Moving Ball 
+Requirements 
+A circle should move: 
+Left → Right → Left 
+continuously. 
+Use: 
+animation-iteration-count: infinite;

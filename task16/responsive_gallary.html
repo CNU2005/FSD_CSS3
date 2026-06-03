@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Responsive Image Gallery</title>
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    .gallery {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 10px;
+        padding: 20px;
+    }
+
+    .gallery img {
+        width: 100%;
+        height: auto;
+        display: block;
+        border-radius: 8px;
+    }
+
+    /* Tablet */
+    @media (max-width: 768px) {
+        .gallery {
+            grid-template-columns: repeat(2, 1fr);
+        }
+    }
+
+    /* Mobile */
+    @media (max-width: 480px) {
+        .gallery {
+            grid-template-columns: 1fr;
+        }
+    }
+</style>
+</head>
+<body>
+
+<div class="gallery">
+    <img src="std.jpg" alt="cnu">
+    <img src="std.jpg" alt="Image 2">
+    <img src="std.jpg" alt="Image 3">
+    <img src="std.jpg" alt="Image 4">
+    <img src="std.jpg" alt="Image 5">
+    <img src="std.jpg" alt="Image 6">
+    <img src="std.jpg" alt="Image 7">
+    <img src="std.jpg" alt="Image 8">
+</div>
+
+</body>
+</html>

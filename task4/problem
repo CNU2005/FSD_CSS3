@@ -1,0 +1,14 @@
+Exercise 4: Student Management Dashboard 
+Requirements 
+Create: 
+• Header  
+• Sidebar  
+• Main Content  
+Desktop: 
+Sidebar | Content 
+Mobile: 
+Content only 
+Hide sidebar on smaller screens. 
+Concepts 
+• Layout Design  
+• Media Queries 

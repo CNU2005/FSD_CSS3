@@ -1,0 +1,6 @@
+Exercise 9: Loading Spinner 
+Requirements 
+Create a circular loader. 
+Use: 
+@keyframes spin 
+Rotate continuously.

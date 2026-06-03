@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Product Card</title>
+</head>
+<style>
+    .container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        background-color: #f0f0f0;
+    }
+    .product-card {
+        background-color: white;
+        border-radius: 10px;
+        box-shadow: 0 0 15px rgba(0,0,0,0.1);
+        width: 500px;
+        height: 500px;
+        overflow: hidden;
+        text-align: center;
+    }
+    .product-image img {
+        width: 100%;
+        height: auto;
+    }
+    .product-image img:hover {
+        transform: scale(1.05);
+        transition: transform 0.3s ease;
+    }
+    button {
+        padding: 10px 20px;
+        background-color: green;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        transition: background-color 0.3s ease, transform 0.3s ease;
+    }
+    button:hover {
+        background-color: blue;
+        transform: scale(1.05);
+    }
+</style>
+<body>
+    <div class="container">
+        <div class="product-card">
+            <div class="product-image">
+                <img src="GT.jpg" alt="Product Image">
+            </div>
+            <div class="product-details">
+                <h2 >Royal Enfield GT 650</h2>
+                <p >$4000</p>
+                <button >Buy Now</button>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

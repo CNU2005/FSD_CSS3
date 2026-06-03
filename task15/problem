@@ -1,0 +1,18 @@
+Exercise 15: Student Management System Homepage 
+Requirements 
+Create: 
+Header 
+• College Logo  
+• Menu  
+Hero Section 
+• Welcome Message  
+• Register Button  
+Features Section 
+• Student Registration  
+• Attendance  
+• Results  
+Footer 
+Features: 
+• Responsive using Media Queries  
+• Button Transitions  
+• Fade-In Animation

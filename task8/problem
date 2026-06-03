@@ -1,0 +1,6 @@
+Exercise 8: Image Zoom Effect
+Requirements
+Display an image.
+On Hover:
+transform: scale(1.2);
+with smooth transition

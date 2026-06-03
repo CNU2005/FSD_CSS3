@@ -1,0 +1,12 @@
+Exercise 1: Responsive Navigation Bar 
+Requirements 
+• Create a navigation bar with:  
+o Home  
+o About  
+o Services  
+o Contact  
+• Desktop (>768px): display menu items horizontally.  
+• Mobile (≤768px): display menu items vertically.  
+Concepts 
+• Flexbox  
+• Media Queries

@@ -1,0 +1,32 @@
+header{
+    background-color: #333;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+aside{
+    background-color: #f4f4f4;
+    padding: 20px;
+    width: 200px;
+}
+main{
+    background-color: #fff;
+    padding: 20px;
+    flex: 1;
+}
+.layout{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    padding: 20px;
+    
+    height: 100vh;
+}
+@media screen and (max-width: 600px) {
+    .layout{
+        flex-direction: column;
+    }
+    aside{
+        display: none;
+    }
+}
